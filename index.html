@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshPick - Premium Organic Pickles</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <i class="fas fa-seedling"></i>
+                    <span class="brand-name">FreshPick</span>
+                </a>
+
+                <!-- Navigation -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search pickles..." class="search-input">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    <div class="action-icons">
+                        <a href="profile.html" class="icon-link" aria-label="Profile">
+                            <i class="fas fa-user profile-icon"></i>
+                        </a>
+                        <a href="cart.html" class="icon-link" aria-label="Cart">
+                            <i class="fas fa-shopping-cart cart-icon">
+                                <span class="cart-count">0</span>
+                            </i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 🥒 1. Hero Carousel Section -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slides">
+                <div class="carousel-slide active">
+                    <div class="slide-content">
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h1>Diwali Special – Up to 30% Off!</h1>
+                            <p>Celebrate the festival of lights with our premium handcrafted pickles</p>
+                            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h1>Buy 2 Get 1 Free – Limited Offer</h1>
+                            <p>Don't miss out on this festive season exclusive deal on your favorite pickles</p>
+                            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h1>Traditional Pickles, Homemade Taste!</h1>
+                            <p>Experience authentic flavors crafted with love and organic ingredients since 1998</p>
+                            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🛍️ 2. Featured Products / Bestsellers -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Favorites</h2>
+                <p>Our most loved pickles, handpicked by thousands of satisfied customers</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card clickable-card" data-product-id="classic-dill" data-product-name="Classic Dill Pickles" data-product-desc="Traditional dill pickles with the perfect crunch and tangy flavor">
+                    <div class="product-badge bestseller">Bestseller</div>
+                    <div class="product-image">
+                        <i class="fas fa-jar"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Dill Pickles</h3>
+                        <p>Traditional dill pickles with the perfect crunch and tangy flavor</p>
+                        <div class="product-price">
+                            <span class="current-price">₹450</span>
+                            <span class="original-price">₹650</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-card clickable-card" data-product-id="spicy-mango" data-product-name="Spicy Mango Pickle" data-product-desc="Exotic blend of ripe mangoes with aromatic spices">
+                    <div class="product-badge customer-favorite">Customer Favorite</div>
+                    <div class="product-image">
+                        <i class="fas fa-jar"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Spicy Mango Pickle</h3>
+                        <p>Exotic blend of ripe mangoes with aromatic spices</p>
+                        <div class="product-price">
+                            <span class="current-price">₹500</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-card clickable-card" data-product-id="garlic-herb" data-product-name="Garlic & Herb Mix" data-product-desc="Premium garlic pickles with fresh herbs and spices">
+                    <div class="product-badge new">New Arrival</div>
+                    <div class="product-image">
+                        <i class="fas fa-jar"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Garlic & Herb Mix</h3>
+                        <p>Premium garlic pickles with fresh herbs and spices</p>
+                        <div class="product-price">
+                            <span class="current-price">₹550</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🌿 3. About / Story Teaser -->
+    <section class="about-teaser">
+        <div class="container">
+            <div class="about-showcase">
+                <div class="showcase-header">
+                    <span class="showcase-badge">Since 1998</span>
+                    <h2>Three Generations of Pickle Perfection</h2>
+                    <p>From Grandma Martha's kitchen to your table - authentic flavors, traditional recipes, and unwavering quality.</p>
+                </div>
+                <div class="showcase-content">
+                    <div class="showcase-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">25+</span>
+                                <span class="stat-label">Years</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">50K+</span>
+                                <span class="stat-label">Families</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Organic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-actions">
+                        <a href="about.html" class="btn btn-primary">Our Story</a>
+                        <a href="shop.html" class="btn btn-outline">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🍴 4. Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Our Pickle Collection</h2>
+                <p>From traditional favorites to exotic flavors, we have something for every palate</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="mango">
+                    <div class="category-icon">
+                        <i class="fas fa-apple-whole"></i>
+                    </div>
+                    <h3>Mango Pickles</h3>
+                    <p>Sweet, tangy, and spicy mango pickles</p>
+                    <span class="product-count">8 varieties</span>
+                </div>
+                <div class="category-card" data-category="lemon">
+                    <div class="category-icon">
+                        <i class="fas fa-lemon"></i>
+                    </div>
+                    <h3>Lemon Pickles</h3>
+                    <p>Zesty and refreshing lemon varieties</p>
+                    <span class="product-count">6 varieties</span>
+                </div>
+                <div class="category-card" data-category="mixed">
+                    <div class="category-icon">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <h3>Mixed Vegetables</h3>
+                    <p>Colorful blend of seasonal vegetables</p>
+                    <span class="product-count">12 varieties</span>
+                </div>
+                <div class="category-card" data-category="garlic">
+                    <div class="category-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Garlic Specialties</h3>
+                    <p>Bold and aromatic garlic pickles</p>
+                    <span class="product-count">5 varieties</span>
+                </div>
+                <div class="category-card" data-category="traditional">
+                    <div class="category-icon">
+                        <i class="fas fa-jar"></i>
+                    </div>
+                    <h3>Traditional Dill</h3>
+                    <p>Classic dill pickles with perfect crunch</p>
+                    <span class="product-count">4 varieties</span>
+                </div>
+                <div class="category-card" data-category="spicy">
+                    <div class="category-icon">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <h3>Spicy Varieties</h3>
+                    <p>Hot and fiery pickles for spice lovers</p>
+                    <span class="product-count">7 varieties</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🧄 5. Why Choose Us / USP -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose FreshPick?</h2>
+                <p>What makes our pickles the perfect choice for your family</p>
+            </div>
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>100% Natural Ingredients</h3>
+                    <p>No artificial preservatives, colors, or flavors. Only pure, organic ingredients.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3>No Preservatives</h3>
+                    <p>Our traditional fermentation process preserves naturally without harmful chemicals.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Traditional Recipes</h3>
+                    <p>Time-tested recipes passed down through generations of pickle masters.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3>Handcrafted in Small Batches</h3>
+                    <p>Each jar is carefully prepared by hand to ensure consistent quality and taste.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🧑‍🍳 6. Recipe / Serving Ideas -->
+    <section class="serving-ideas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ways to Enjoy Our Pickles</h2>
+                <p>Discover creative ways to incorporate our pickles into your meals</p>
+            </div>
+            <div class="serving-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Burger & Sandwich Topping</h3>
+                        <p>Add a tangy crunch to your burgers and sandwiches for an extra burst of flavor</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Side with Main Dishes</h3>
+                        <p>Perfect accompaniment to rice, dal, and curries - the traditional way</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Snack Time</h3>
+                        <p>Enjoy as a healthy, flavorful snack anytime - guilt-free indulgence</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-wine-glass"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Charcuterie Boards</h3>
+                        <p>Add variety and flavor to your cheese boards and party platters</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 📰 8. Newsletter Signup / Special Offers -->
+    <section class="newsletter-offer">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="offer-badge">Special Offer</div>
+                <h2>Join the Pickle Club</h2>
+                <p>Get 10% off your first order and stay updated with our latest flavors and exclusive offers!</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary">Get My Discount</button>
+                </form>
+                <p class="newsletter-note">Join 10,000+ pickle lovers who get exclusive deals and new product updates!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🤝 9. Social Media / Community Section -->
+    <section class="social-community">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join Our Pickle Community</h2>
+                <p>Follow us for recipes, tips, and behind-the-scenes content</p>
+            </div>
+            <div class="social-grid">
+                <div class="social-card instagram">
+                    <div class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Daily pickle inspiration and recipes</p>
+                    <a href="#" class="social-link">Follow @FreshPick</a>
+                </div>
+                <div class="social-card facebook">
+                    <div class="social-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p>Community discussions and tips</p>
+                    <a href="#" class="social-link">Join Our Group</a>
+                </div>
+                <div class="social-card youtube">
+                    <div class="social-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube</h3>
+                    <p>Pickle-making tutorials and recipes</p>
+                    <a href="#" class="social-link">Subscribe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-seedling"></i>
+                        <span class="brand-name">FreshPick</span>
+                    </div>
+                    <p>Bringing you the freshest, most delicious pickles made with love and organic ingredients.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (555) 123-PICKLE</p>
+                        <p><i class="fas fa-envelope"></i> hello@freshpick.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Farm Road, Organic Valley</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FreshPick. All rights reserved. Made with ❤️ and organic ingredients.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

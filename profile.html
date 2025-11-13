@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - FreshPick</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-seedling"></i>
+                    <span class="brand-name">FreshPick</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search pickles..." class="search-input">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    <div class="action-icons">
+                        <a href="profile.html" class="icon-link" aria-label="Profile">
+                            <i class="fas fa-user profile-icon"></i>
+                        </a>
+                        <a href="cart.html" class="icon-link" aria-label="Cart">
+                            <i class="fas fa-shopping-cart cart-icon"><span class="cart-count">0</span></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profile Overview -->
+    <section class="profile-hero">
+        <div class="container">
+            <div class="profile-overview">
+                <div class="avatar"><i class="fas fa-user"></i></div>
+                <div class="user-info">
+                    <h1>Hello, Priya!</h1>
+                    <p>priya@example.com</p>
+                </div>
+                <button class="btn btn-primary edit-profile-btn">Edit Profile</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-content">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Side Navigation -->
+                <aside class="profile-nav" aria-label="Profile navigation">
+                    <button class="nav-item active" data-target="#orders"><i class="fas fa-box"></i> My Orders</button>
+                    <button class="nav-item" data-target="#wishlist"><i class="fas fa-heart"></i> Wishlist</button>
+                    <button class="nav-item" data-target="#balance"><i class="fas fa-wallet"></i> My Balance</button>
+                    <button class="nav-item" data-target="#transactions"><i class="fas fa-receipt"></i> View Transactions</button>
+                    <button class="nav-item" data-target="#refer"><i class="fas fa-gift"></i> Refer & Earn</button>
+                    <button class="nav-item" data-target="#addresses"><i class="fas fa-map-marker-alt"></i> Addresses</button>
+                    <button class="nav-item" data-target="#settings"><i class="fas fa-cog"></i> Account Settings</button>
+                    <button class="nav-item" data-target="#help"><i class="fas fa-headset"></i> Help & Support</button>
+                    <button class="nav-item logout" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                </aside>
+
+                <!-- Sections -->
+                <div class="profile-sections">
+                    <!-- Orders -->
+                    <section id="orders" class="profile-section active" aria-labelledby="orders-title">
+                        <h2 id="orders-title">My Orders</h2>
+                        <div class="orders-list">
+                            <div class="order-card">
+                                <div class="order-product">
+                                    <div class="thumb"><i class="fas fa-jar"></i></div>
+                                    <div>
+                                        <h3>Classic Dill Pickles</h3>
+                                        <span class="meta">Ordered on 02 Oct 2025</span>
+                                    </div>
+                                </div>
+                <div class="order-info">
+                                    <span class="price">$8.99 × 2</span>
+                                    <span class="badge delivered">Delivered</span>
+                    <button class="btn btn-outline small view-order" data-order-id="1001">View Details</button>
+                                </div>
+                            </div>
+                            <div class="order-card">
+                                <div class="order-product">
+                                    <div class="thumb"><i class="fas fa-jar"></i></div>
+                                    <div>
+                                        <h3>Spicy Jalapeño Pickles</h3>
+                                        <span class="meta">Ordered on 28 Sep 2025</span>
+                                    </div>
+                                </div>
+                <div class="order-info">
+                                    <span class="price">$9.99 × 1</span>
+                                    <span class="badge processing">Processing</span>
+                    <button class="btn btn-outline small view-order" data-order-id="1002">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Wishlist -->
+                    <section id="wishlist" class="profile-section" aria-labelledby="wishlist-title">
+                        <h2 id="wishlist-title">Wishlist</h2>
+                        <div class="wishlist-grid">
+                            <div class="wish-card">
+                                <div class="wish-image"><i class="fas fa-jar"></i></div>
+                                <h3>Mango Pickle</h3>
+                                <div class="wish-actions">
+                                    <span class="price">$7.99</span>
+                                    <div class="cart-controls">
+                                        <button class="cart-btn minus-btn" data-product="wish-mango">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <div class="cart-center">
+                                            <span class="quantity" data-product="wish-mango">0</span>
+                                            <span class="add-to-cart-text">Add to Cart</span>
+                                        </div>
+                                        <button class="cart-btn plus-btn" data-product="wish-mango">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button class="link danger remove-wish" aria-label="Remove from wishlist">Remove</button>
+                            </div>
+                            <div class="wish-card">
+                                <div class="wish-image"><i class="fas fa-jar"></i></div>
+                                <h3>Lemon Zest</h3>
+                                <div class="wish-actions">
+                                    <span class="price">$6.99</span>
+                                    <div class="cart-controls">
+                                        <button class="cart-btn minus-btn" data-product="wish-lemon">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <div class="cart-center">
+                                            <span class="quantity" data-product="wish-lemon">0</span>
+                                            <span class="add-to-cart-text">Add to Cart</span>
+                                        </div>
+                                        <button class="cart-btn plus-btn" data-product="wish-lemon">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button class="link danger remove-wish" aria-label="Remove from wishlist">Remove</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Balance -->
+                    <section id="balance" class="profile-section" aria-labelledby="balance-title">
+                        <h2 id="balance-title">Wallet Balance</h2>
+                        <div class="balance-card">
+                            <div class="balance-amount">
+                                <p class="available-balance-label"><strong>Available Balance</strong></p>
+                                <span class="available-balance-value" id="balanceAmount">₹500</span>
+                            </div>
+                            <div class="balance-actions">
+                                <button class="top-up-btn" id="topUpBalance"><i class="fas fa-plus-circle"></i> Top Up</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- View Transactions -->
+                    <section id="transactions" class="profile-section" aria-labelledby="transactions-title">
+                        <h2 id="transactions-title">Transaction History</h2>
+                        <div class="transactions-container">
+                            <div class="transaction-card">
+                                <div class="transaction-icon credit">
+                                    <i class="fas fa-arrow-down"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <h3>Wallet Top-Up</h3>
+                                    <p class="transaction-date">15 Nov 2025</p>
+                                </div>
+                                <div class="transaction-amount credit">+₹500</div>
+                            </div>
+                            <div class="transaction-card">
+                                <div class="transaction-icon debit">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <h3>Purchase - Classic Dill Pickles</h3>
+                                    <p class="transaction-date">10 Nov 2025</p>
+                                </div>
+                                <div class="transaction-amount debit">-₹299</div>
+                            </div>
+                            <div class="transaction-card">
+                                <div class="transaction-icon credit">
+                                    <i class="fas fa-arrow-down"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <h3>Referral Bonus</h3>
+                                    <p class="transaction-date">05 Nov 2025</p>
+                                </div>
+                                <div class="transaction-amount credit">+₹200</div>
+                            </div>
+                            <div class="transaction-card">
+                                <div class="transaction-icon debit">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <h3>Purchase - Spicy Jalapeño</h3>
+                                    <p class="transaction-date">02 Nov 2025</p>
+                                </div>
+                                <div class="transaction-amount debit">-₹399</div>
+                            </div>
+                            <div class="transaction-card">
+                                <div class="transaction-icon credit">
+                                    <i class="fas fa-arrow-down"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <h3>Wallet Top-Up</h3>
+                                    <p class="transaction-date">28 Oct 2025</p>
+                                </div>
+                                <div class="transaction-amount credit">+₹1000</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Refer & Earn -->
+                    <section id="refer" class="profile-section" aria-labelledby="refer-title">
+                        <div class="referral-wrapper">
+                            <header class="referral-header">
+                                <h2 id="refer-title">Refer a Friend</h2>
+                                <p class="referral-subtitle">Invite friends, get up to ₹500</p>
+                                <p class="refer-description">Share your code and celebrate together each time a new friend joins FreshPick.</p>
+                            </header>
+
+                            <div class="referral-visual" aria-hidden="true">
+                                <i class="fas fa-gift"></i>
+                            </div>
+
+                            <div class="referral-code-card" role="group" aria-labelledby="referralCodeLabel">
+                                <span class="label" id="referralCodeLabel">Your Referral Code</span>
+                                <div class="referral-code-row">
+                                    <div class="code" id="referralCode">FRPK123</div>
+                                    <button class="referral-copy-btn" id="copyReferral" type="button">
+                                        <i class="fas fa-copy"></i>
+                                        Copy Code
+                                    </button>
+                                </div>
+                            </div>
+
+
+                            <div class="referral-share-actions">
+                                <button class="share-button whatsapp" type="button">
+                                    <i class="fab fa-whatsapp"></i>
+                                    Share on WhatsApp
+                                </button>
+                                <button class="share-button telegram" type="button">
+                                    <i class="fab fa-telegram-plane"></i>
+                                    Share via Telegram
+                                </button>
+                                <button class="share-button copy-link" type="button">
+                                    <i class="fas fa-link"></i>
+                                    Copy Invite Link
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Addresses -->
+                    <section id="addresses" class="profile-section" aria-labelledby="addresses-title">
+                        <div class="section-header-row">
+                            <h2 id="addresses-title">Address Book</h2>
+                            <button class="btn btn-primary small" id="addAddressBtn"><i class="fas fa-plus"></i> Add Address</button>
+                        </div>
+                        <div class="address-grid">
+                            <div class="address-card">
+                                <h3>Home</h3>
+                                <p>123 Farm Road, Organic Valley, CA 90210</p>
+                                <div class="address-actions">
+                                    <button class="btn btn-outline small">Edit</button>
+                                    <button class="btn btn-outline small danger">Delete</button>
+                                </div>
+                            </div>
+                            <div class="address-card">
+                                <h3>Office</h3>
+                                <p>55 Market Street, Suite 210, San Francisco, CA</p>
+                                <div class="address-actions">
+                                    <button class="btn btn-outline small">Edit</button>
+                                    <button class="btn btn-outline small danger">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Help & Support -->
+                    <section id="help" class="profile-section" aria-labelledby="help-title">
+                        <h2 id="help-title">Help & Support</h2>
+                        <div class="support-section">
+                            <div class="support-intro">
+                                <h3>How can we help you?</h3>
+                                <p>If you experience any issues, we’re here to help! Choose one of the options below to get in touch.</p>
+                            </div>
+ 
+                            <div class="support-options">
+                                <div class="support-card support-card-chat">
+                                    <div class="support-card-header">
+                                        <i class="fas fa-comments"></i>
+                                        <span>Chat with Us</span>
+                                    </div>
+                                    <button class="support-btn" id="supportChatBtn">Chat with Us</button>
+                                </div>
+                                <div class="support-card support-card-call">
+                                    <div class="support-card-header">
+                                        <i class="fas fa-phone-alt"></i>
+                                        <span>Call Now</span>
+                                    </div>
+                                    <button class="support-btn" id="supportCallBtn">Call Now</button>
+                                    <div class="support-info-card" id="supportCallInfo" hidden>
+                                        <div class="support-info-icon"><i class="fas fa-phone"></i></div>
+                                        <p>Call us at: +91 98765 43210</p>
+                                        <p>Available: Mon–Sat, 9:00 AM – 8:00 PM</p>
+                                    </div>
+                                </div>
+                                <div class="support-card support-card-email">
+                                    <div class="support-card-header">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>Email Us</span>
+                                    </div>
+                                    <button class="support-btn" id="supportEmailBtn">Email Us</button>
+                                    <div class="support-info-card" id="supportEmailInfo" hidden>
+                                        <div class="support-info-icon"><i class="fas fa-envelope-open-text"></i></div>
+                                        <p>Email: support@freshpick.com</p>
+                                        <p>We’ll get back to you within 24 hours.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Chat Window -->
+                            <div class="support-chat-window" hidden>
+                                <div class="chat-header">
+                                    <h3>Live Chat Support</h3>
+                                    <button class="chat-close-btn" aria-label="Close chat"><i class="fas fa-times"></i></button>
+                                </div>
+                                <div class="chat-messages" id="chatMessages">
+                                    <!-- Chat messages will be appended here by JavaScript -->
+                                    <div class="chat-message admin-message">
+                                        <div class="message-bubble">
+                                            <p>Hi there! How can I help you today? 😊</p>
+                                            <span class="message-time">10:00 AM</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-input-area">
+                                    <label for="chatAttachment" class="chat-attach-btn" aria-label="Attach files or images">
+                                        <i class="fas fa-paperclip"></i>
+                                        <input type="file" id="chatAttachment" accept="image/*" multiple hidden>
+                                    </label>
+                                    <div class="chat-input-wrapper">
+                                        <input type="text" id="chatInput" placeholder="Type your message..." aria-label="Chat message input">
+                                    </div>
+                                    <button id="chatSendBtn" class="chat-send-btn" aria-label="Send message">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Settings -->
+                    <section id="settings" class="profile-section" aria-labelledby="settings-title">
+                        <h2 id="settings-title">Account Settings</h2>
+                        <form class="settings-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profileName">Name</label>
+                                    <input type="text" id="profileName" value="Priya" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profileEmail">Email</label>
+                                    <input type="email" id="profileEmail" value="priya@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profilePhone">Phone Number</label>
+                                    <input type="tel" id="profilePhone" value="+91 98765 43210" placeholder="Enter your phone number">
+                                </div>
+                                <div class="form-group">
+                                    <label for="profilePassword">Password</label>
+                                    <input type="password" id="profilePassword" placeholder="••••••••">
+                                </div>
+                            </div>
+                            <div class="form-row single">
+                                <div class="form-group">
+                                    <label for="profilePasswordConfirm">Confirm Password</label>
+                                    <input type="password" id="profilePasswordConfirm" placeholder="••••••••">
+                                </div>
+                            </div>
+                            <div class="toggles">
+                                <label class="toggle">
+                                    <input type="checkbox" id="newsletterToggle" checked>
+                                    <span class="slider"></span>
+                                    <span class="label">Subscribe to newsletter</span>
+                                </label>
+                                <label class="toggle">
+                                    <input type="checkbox" id="offersToggle" checked>
+                                    <span class="slider"></span>
+                                    <span class="label">Get exclusive offers</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="saveSettingsBtn">Save Changes</button>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite">Profile updated successfully!</div>
+
+    <!-- Top Up Modal -->
+    <div class="modal" id="topUpModal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="topUpTitle">
+            <button class="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h2 id="topUpTitle">Add Money to Wallet</h2>
+                <p>Select an amount or enter a custom value</p>
+            </div>
+            <div class="modal-body">
+                <div class="custom-amount">
+                    <label for="customAmount">Enter amount:</label>
+                    <div class="custom-input-wrapper">
+                        <span class="currency">₹</span>
+                        <input type="number" id="customAmount" placeholder="Enter amount" min="1">
+                    </div>
+                </div>
+                <div class="preset-amounts">
+                    <button class="preset-btn" data-amount="100">₹100</button>
+                    <button class="preset-btn" data-amount="200">₹200</button>
+                    <button class="preset-btn" data-amount="500">₹500</button>
+                </div>
+                <button class="btn btn-primary btn-full" id="confirmTopUp">Add to Wallet</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- View Transactions Modal -->
+    <div class="modal" id="transactionsModal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content modal-large" role="dialog" aria-modal="true" aria-labelledby="transactionsTitle">
+            <button class="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h2 id="transactionsTitle">Transaction History</h2>
+            </div>
+            <div class="modal-body">
+                <div class="transactions-list">
+                    <div class="transaction-card">
+                        <div class="transaction-info">
+                            <div class="transaction-type credit">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <h4>Added Money</h4>
+                                <p class="transaction-date">12 Oct 2025 at 02:15 PM</p>
+                            </div>
+                        </div>
+                        <span class="transaction-amount credit">+₹500</span>
+                    </div>
+                    <div class="transaction-card">
+                        <div class="transaction-info">
+                            <div class="transaction-type debit">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <h4>Order #1001 - Purchase</h4>
+                                <p class="transaction-date">10 Oct 2025 at 05:30 PM</p>
+                            </div>
+                        </div>
+                        <span class="transaction-amount debit">-₹350</span>
+                    </div>
+                    <div class="transaction-card">
+                        <div class="transaction-info">
+                            <div class="transaction-type debit">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <h4>Order #1002 - Purchase</h4>
+                                <p class="transaction-date">03 Oct 2025 at 11:45 AM</p>
+                            </div>
+                        </div>
+                        <span class="transaction-amount debit">-₹199</span>
+                    </div>
+                    <div class="transaction-card">
+                        <div class="transaction-info">
+                            <div class="transaction-type credit">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <h4>Referral Bonus</h4>
+                                <p class="transaction-date">15 Sep 2025 at 08:00 AM</p>
+                            </div>
+                        </div>
+                        <span class="transaction-amount credit">+₹50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Details Modal -->
+    <div class="quick-view-modal" id="orderModal" aria-hidden="true">
+        <div class="quick-view-backdrop"></div>
+        <div class="quick-view-content" role="dialog" aria-modal="true">
+            <button class="quick-view-close" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="quick-view-body">
+                <div class="quick-view-image"><i class="fas fa-jar"></i></div>
+                <div class="quick-view-info">
+                    <h3>Order #<span id="orderId">1001</span></h3>
+                    <p>Date: <span id="orderDate">02 Oct 2025</span></p>
+                    <p>Items: Classic Dill Pickles × <span id="orderQty">2</span></p>
+                    <div class="product-price">
+                        <span class="current-price" id="orderTotal">$17.98</span>
+                    </div>
+                    <span class="badge delivered" id="orderStatus">Delivered</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-seedling"></i>
+                        <span class="brand-name">FreshPick</span>
+                    </div>
+                    <p>Bringing you the freshest, most delicious pickles made with love and organic ingredients.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (555) 123-PICKLE</p>
+                        <p><i class="fas fa-envelope"></i> hello@freshpick.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Farm Road, Organic Valley</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 FreshPick. All rights reserved. Made with ❤️ and organic ingredients.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        // Load wishlist from localStorage and display it
+        document.addEventListener('DOMContentLoaded', () => {
+            const wishlistGrid = document.querySelector('.wishlist-grid');
+            if (!wishlistGrid) return;
+            
+            function loadWishlist() {
+                const wishlist = window.wishlistManager.getWishlist();
+                
+                if (wishlist.length === 0) {
+                    wishlistGrid.innerHTML = '<p style="text-align: center; padding: 2rem; color: #999;">Your wishlist is empty. Add items from the shop or product details page!</p>';
+                    return;
+                }
+                
+                // Clear existing static items
+                wishlistGrid.innerHTML = '';
+                
+                wishlist.forEach(product => {
+                    const productId = product.id || product.title.toLowerCase().replace(/\s+/g, '-');
+                    const priceText = product.price || '$0.00';
+                    
+                    const wishCard = document.createElement('div');
+                    wishCard.className = 'wish-card';
+                    wishCard.innerHTML = `
+                        <div class="wish-image"><i class="fas fa-jar"></i></div>
+                        <h3>${product.title}</h3>
+                        <div class="wish-actions">
+                            <span class="price">${priceText}</span>
+                            <div class="cart-controls">
+                                <button class="cart-btn minus-btn" data-product="wish-${productId}">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <div class="cart-center">
+                                    <span class="quantity" data-product="wish-${productId}">0</span>
+                                    <span class="add-to-cart-text">Add to Cart</span>
+                                </div>
+                                <button class="cart-btn plus-btn" data-product="wish-${productId}">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <button class="link danger remove-wish" aria-label="Remove from wishlist" data-product-id="${productId}">Remove</button>
+                    `;
+                    
+                    wishlistGrid.appendChild(wishCard);
+                });
+                
+                // Attach remove button listeners
+                document.querySelectorAll('.remove-wish').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const productId = this.dataset.productId;
+                        window.wishlistManager.removeFromWishlist(productId);
+                        loadWishlist();
+                    });
+                });
+            }
+            
+            loadWishlist();
+        });
+    </script>
+</body>
+</html>
